@@ -1,4 +1,6 @@
-export const PORTRAIT = '/rushma.jpg'
+const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`
+
+export const PORTRAIT = asset('rushma.jpg')
 
 export const GITHUB = 'https://github.com/rushma22'
 export const LINKEDIN = 'https://www.linkedin.com/in/rushmanajeeb/'
@@ -71,8 +73,8 @@ export const projects: Project[] = [
     badge: '4 repos',
     frame: 'screen',
     shots: [
-      { src: '/projects/plateup-hero.jpg', alt: 'PlateUp landing page with the QR menu headline' },
-      { src: '/projects/plateup-flow.jpg', alt: 'PlateUp scan, order, and serve steps' },
+      { src: asset('projects/plateup-hero.jpg'), alt: 'PlateUp landing page with the QR menu headline' },
+      { src: asset('projects/plateup-flow.jpg'), alt: 'PlateUp scan, order, and serve steps' },
     ],
   },
   {
@@ -87,8 +89,8 @@ export const projects: Project[] = [
     badge: 'Volunteer',
     frame: 'screen',
     shots: [
-      { src: '/projects/safeherspace-home.png', alt: 'SafeHerSpace homepage' },
-      { src: '/projects/safeherspace-support.png', alt: 'SafeHerSpace find support page' },
+      { src: asset('projects/safeherspace-home.png'), alt: 'SafeHerSpace homepage' },
+      { src: asset('projects/safeherspace-support.png'), alt: 'SafeHerSpace find support page' },
     ],
   },
   {
@@ -103,10 +105,10 @@ export const projects: Project[] = [
     badge: 'In build',
     frame: 'phone',
     shots: [
-      { src: '/projects/servicego-home.jpg', alt: 'ServiceGo home screen' },
-      { src: '/projects/servicego-services.jpg', alt: 'ServiceGo cleaning services list' },
-      { src: '/projects/servicego-bookings.jpg', alt: 'ServiceGo bookings list' },
-      { src: '/projects/servicego-admin.jpg', alt: 'ServiceGo admin panel' },
+      { src: asset('projects/servicego-home.jpg'), alt: 'ServiceGo home screen' },
+      { src: asset('projects/servicego-services.jpg'), alt: 'ServiceGo cleaning services list' },
+      { src: asset('projects/servicego-bookings.jpg'), alt: 'ServiceGo bookings list' },
+      { src: asset('projects/servicego-admin.jpg'), alt: 'ServiceGo admin panel' },
     ],
   },
 ]
